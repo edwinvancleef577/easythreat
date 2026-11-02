@@ -4,6 +4,24 @@ Kompakte Aggro-Balken und ein Kampfjournal für OctoWoW. Von **VanCleef**.
 
 **Build:** `20261018-colors1` (Entwicklungsstand)
 
+## Screenshots
+
+### Einstellungen
+
+![EasyThreat-Einstellungen](EasyThreat/GithubImages/easythreat_menu.png)
+
+### Aggro-Balken mit EasyCast
+
+![EasyThreat-Balken neben den EasyCast-Zauberhinweisen](EasyThreat/GithubImages/aggro%20und%20quickcast.png)
+
+### Kampfjournal
+
+![EasyThreat-Kampfjournal](EasyThreat/GithubImages/battlelog.png)
+
+### Übersicht im Spiel
+
+![EasyThreat und EasyCast in der Spieloberfläche](EasyThreat/GithubImages/fullscreen.png)
+
 ## Installation
 
 ### OctoWoW-Launcher

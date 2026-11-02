@@ -6,6 +6,24 @@ See who has aggro and how close you or your pet are to taking it. EasyThreat add
 
 **Build:** `20261018-colors1` (development build) · **Author:** VanCleef
 
+## Screenshots
+
+### Settings
+
+![EasyThreat settings](EasyThreat/GithubImages/easythreat_menu.png)
+
+### Threat bars with EasyCast
+
+![EasyThreat bars alongside EasyCast spell hints](EasyThreat/GithubImages/aggro%20und%20quickcast.png)
+
+### Combat journal
+
+![EasyThreat combat journal](EasyThreat/GithubImages/battlelog.png)
+
+### In-game overview
+
+![EasyThreat and EasyCast in the game interface](EasyThreat/GithubImages/fullscreen.png)
+
 ## Installation
 
 ### OctoWoW Launcher
