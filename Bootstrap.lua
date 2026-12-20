@@ -82,7 +82,9 @@ local logs={"CHAT_MSG_COMBAT_SELF_HITS","CHAT_MSG_COMBAT_PET_HITS","CHAT_MSG_COM
     "CHAT_MSG_SPELL_PERIODIC_SELF_BUFFS","CHAT_MSG_SPELL_PERIODIC_PARTY_BUFFS","CHAT_MSG_SPELL_PERIODIC_FRIENDLYPLAYER_BUFFS"}
 for _, name in ipairs(logs) do frame:RegisterEvent(name) end
 frame:SetScript("OnEvent",function()
-    if event=="ADDON_LOADED" and arg1=="EasyThreat" then
+    if event=="ADDON_LOADED" then
+        -- Launcher installs can use the lowercase repository name as the folder.
+        if E.db or type(arg1)~="string" or string.lower(arg1)~="easythreat" then return end
         E:InitDB(); E:InitFormats(); E:InitLocalThreat(); E:InitUI(); E:InitThreatTooltip(); E:InitConfig(); E:PositionMinimap()
         E:InitRecording(); E:InitJournal()
         E:Print(E.version .. " - /et")
